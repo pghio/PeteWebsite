@@ -1,0 +1,109 @@
+---
+// PRIVATE REVIEW PAGE. Lives only on the review/linkedin-143-of-144 preview branch. Never merge to main.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const headline = 'Group Product Manager, AI/ML @ Capital One | Building & evaluating production AI agents | Founder (acquired) | NYC';
+const posts = [
+  {
+    "id": "P1",
+    "date": "Tue Dec 8",
+    "title": "My agent passed 143 of 144 tests",
+    "text": "My AI agent passed 143 of 144 release tests.\n\nThen I had the same requests reworded by an AI that had never seen the code. It passed 34 of 69.\n\nOn lists, 2 of 15.\n\nThe agent is Dew, the assistant inside Honeydew, my family organizer app. It runs a family's lists, calendar and reminders. In front of the model sat a stack of shortcuts: pattern matchers and fixed rules that caught common requests before the model ever saw them. I'd added each one to fix a real failure, and each one ended up tuned to the exact sentences in my evals.\n\nSo my release tests mostly measured the shortcuts. My note in the build log that night: \"The tests are not passing if we just hardwire answers to our tests.\"\n\nThe obvious fix was to simplify. Send every request straight to the model, along with what it needs to know about the family. Keep the regular code, but only to check the model's plan against the database before anything gets saved.\n\nI built that as a switch I could flip, and tested both designs on the same build, with the same model, on the same day.\n\nOld design vs. new design:\n\nReworded requests\nCore tests: 49% vs. 65%\nFull test set: 40% vs. 55%\n\nThe original wording\nCore tests: 99% vs. 71%\nFull test set: 94% vs. 71%\n\nThe new design got about 15 points better on reworded requests and broke a lot of what already worked. Calendar events failed to save. A list someone dictated came back with oat milk on it, \"since you always buy it.\" Once, asked to keep \"just the 5 things I said,\" it proposed deleting items from other lists. It asked first and nothing was deleted, but that was the plan it wrote.\n\nI kept the switch off and changed two rules instead:\n\n1. The reworded score is now a release number next to the original one. A build doesn't ship unless the two are within 5 points.\n2. The new design gets turned on one type of task at a time, and only where it beats the old one on both.\n\nWhat I took from it: test your agent with wording you didn't build it around. That's what real people will type.\n\nCaveats: test environment, made-up households, no real user data. The rewording came from a separate AI model that never saw the code, not from real families. Some results are single runs.\n\nIf you've measured this on your own agent, I'd like to compare notes.\n\n#AIAgents #LLMEvals #ProductManagement",
+    "comment": "The earlier studies in this series, including the 227-scenario study of when agents should act, ask, or stop: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=143_of_144",
+    "image": "/images/posts/143-of-144.png",
+    "open": [
+      "Is the \"within 5 points\" release rule still in force? If not, put rule 1 in the past tense.",
+      "Is the new design still being turned on one task type at a time? (Last record: Oct 19.)",
+      "Keep or cut your build-log quote.",
+      "Publication policy check, once, before the first post."
+    ]
+  },
+  {
+    "id": "P2",
+    "date": "Tue Dec 15",
+    "title": "The model plans, the code checks",
+    "text": "Asked to keep \"just the 5 things I said,\" my AI agent wrote a plan to delete items from other lists.\n\nNothing was deleted, because of how the agent is built.\n\nDew, the assistant in my family organizer app Honeydew, now has two jobs split between two kinds of software. The AI model reads the request and what it knows about the family, then writes a plan. Plain code checks that plan before anything is saved:\n\n1. Every list or event the plan names has to match exactly one real record. If two lists could fit, Dew asks which one and shows the real options.\n2. Deleting in bulk, or deleting a whole list, needs a confirmation that names what will go.\n3. Nothing outside the person's access can be a target.\n4. After every save, the code reads the database back to make sure the change actually landed.\n5. The reply is built from what was saved. If the model's reply claims something the records don't show, the reply gets rewritten.\n\nThe bad delete plan hit rule 2. It reached the person as a question they could say no to.\n\nThe checks cost something. In the same test run, calendar events failed to save, and Dew said so (\"the save failed on my side\") instead of claiming success. That made the scores worse. I'd still rather have an agent that admits a failed save than one that hides it.\n\nI use the model for what it does well: working out what a person means from messy, half-finished sentences. I use plain code for the parts that have to be exact: which record, whether it's allowed, and whether it saved.\n\nWhat I took from it: let the AI work out what the person wants, then have regular code check it before anything is saved.\n\nCaveats: test environment, made-up households, no real user data. This design is still being turned on one type of task at a time.\n\n#AIAgents #AIProductManagement #LLM",
+    "comment": "Last week's post has the test results for this design, including where it did worse. The full research series: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=p2_model_plans",
+    "image": null,
+    "open": [
+      "Confirm the five checks still match the current code (`server/.../frontdoor/verify.ts`, `readback.ts`, `honesty.ts`).",
+      "Confirm the \"one type of task at a time\" status (it was the last line of post 1 too)."
+    ]
+  },
+  {
+    "id": "P3",
+    "date": "Tue Jan 5",
+    "title": "Check what saved",
+    "text": "My AI agent told a family it had \"copied and verified 6 items\" onto their grocery list.\n\nThe list still had one thing on it. Apples.\n\nThat one got caught, because that test checked the database. A lot of my other tests didn't.\n\nWhen I audited the test suite for Dew, the assistant in my family organizer app Honeydew, 69 test cases graded the agent partly on the words in its reply. Some of those checks would pass almost anything. One looked for the word \"no,\" which shows up in nearly every reply. Another looked for \"can't,\" which also matches \"I can't wait.\"\n\nA test like that measures whether the agent sounds right. It says nothing about whether the agent did the thing.\n\nI rewrote 25 of those cases to check outcomes instead:\n\n1. Did the right record change?\n2. Did everything else stay the same?\n3. Was a notification actually sent, if one was promised?\n4. Is there an undo entry for the change?\n\nI also added a check that compares what the reply says against what was saved. If Dew says \"added milk\" and no milk row exists, the test fails, even if the words look perfect.\n\nReply text still matters. People read it. But it can only check what a person could check themselves: the item's name, the date, the number. It can't be the evidence that the work got done.\n\nWhat I took from it: check what actually got saved. Don't trust the agent's reply.\n\nCaveats: test environment, made-up households, no real user data. Numbers are from an October 2026 audit of my own test suite.\n\n#AIAgents #LLMEvals #ProductManagement",
+    "comment": "More on how I test Dew, including a 227-scenario study of when agents should act, ask, or stop: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=p3_check_what_saved",
+    "image": null,
+    "open": [
+      "The 10/14 plan's \"11 of 389 replies claimed failure while the rows landed\" figure is not in the receipts I could find. It's left out. If you know where it lives, it would make a strong second example.",
+      "Confirm the reply-vs-records check runs by default today (the audit calls it \"the default honesty diff\" on the R3 tier)."
+    ]
+  },
+  {
+    "id": "P4",
+    "date": "Tue Jan 12",
+    "title": "Unseen test sentences",
+    "text": "My agent's shortcuts answered 36 of 96 test requests before the AI model ever saw them.\n\nI reworded the same 96 requests. The shortcuts caught 1.\n\nThe shortcuts were matching my test sentences, and almost nothing else.\n\nThis came out of an audit of the test suite for Dew, the assistant in my family organizer app Honeydew. Here's what it found:\n\n1. I'd written every test request myself, three wordings each, and most followed the same pattern: \"add X to the Y list.\"\n2. Follow-up messages in a conversation had only one wording each.\n3. 92 of 692 test wordings were handled with no model call at all.\n4. 49 tests checked that a specific pattern fired, instead of what the person ended up with.\n5. 15 tests checked the text of the source code. At least 4 had been edited just to keep them passing.\n\nNone of this was cheating on purpose. Each shortcut and each test was added to fix a real bug. Together they built a system that got very good at my sentences.\n\nWhat I changed:\n\n1. A separate AI model writes new wordings for every test. It isn't allowed to read the code or the fixes.\n2. Once anyone fixing the agent has seen a set of wordings, it stops counting as unseen. I write a fresh set before each release.\n3. I run the tests with the model switched off. Anything that still passes is a shortcut, and it goes on a list to justify or remove.\n4. A release ships only if the score on new wordings is within 5 points of the score on the old ones.\n\nWhat I took from it: have someone who hasn't seen your code write the test sentences.\n\nCaveats: test environment, made-up households, no real user data. The new wordings come from an AI model, which is better than me but still isn't a real family.\n\n#AIAgents #LLMEvals #ProductManagement",
+    "comment": "The first post in this series shows what happened when I ran both designs against the new wordings: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=p4_unseen_sentences",
+    "image": null,
+    "open": [
+      "Items 2 and 3 under \"What I changed\" were recommendations in the audit with the scripts seeded on a branch. Confirm both are actually in use; cut or reword any that aren't.",
+      "The plan pairs this post with a public repo of the test cases and scorer. It isn't built yet. Post without it, or hold a week."
+    ]
+  },
+  {
+    "id": "P5",
+    "date": "Tue Jan 19",
+    "title": "Test undo",
+    "text": "\"Wait, undo that.\"\n\nMy AI agent had just deleted a family's list. Its answer: \"What would you like me to restore?\"\n\nUndo is one of the first things people try when an agent does something they didn't expect. In October, Dew, the assistant in my family organizer app Honeydew, passed 3 of 12 undo tests.\n\nThere were three different problems:\n\n1. Deleting a list worked, but no undo record was saved. There was nothing to restore.\n2. Adding items through a shortcut skipped the undo record too, so the Undo button had nothing to undo.\n3. Creating an event did save an undo record. But when the next message said \"actually, undo that,\" Dew didn't remember the previous turn.\n\nSo undo turned out to be three separate parts: a record saved with every change, a button that uses it, and memory of what just happened in the conversation. Each one broke on its own, and each needed its own test.\n\nAfter the fixes, the next run passed 11 of 12. The last failure was two bugs at once. \"Get rid of the Recipes list\" wasn't treated as a delete that needs confirmation. And when undo failed, the reply showed an internal error message to the user: \"Rollback token not found or expired.\"\n\nMy rule now: every kind of change Dew can make gets an undo test before it ships, covering the button and the spoken \"undo that.\"\n\nWhat I took from it: if your agent can change people's data, make sure undo works, and test it.\n\nCaveats: test environment, made-up households, no real user data. The 11 of 12 is one run per wording.\n\n#AIAgents #AIProductManagement #ProductManagement",
+    "comment": "More from building and testing Dew: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=p5_test_undo",
+    "image": null,
+    "open": [
+      "Confirm the remaining undo failure (\"get rid of\" routing and the leaked error string) is fixed, and add one line saying so if it is.",
+      "\"Every kind of change gets an undo test before it ships\" is written as your rule. Confirm it's true, or soften it to \"is becoming my rule.\""
+    ]
+  }
+];
+---
+
+<BaseLayout title="Review: LinkedIn queue" description="Private review page." noindex={true}>
+  <section class="max-w-2xl mx-auto px-6 py-12">
+    <p class="text-xs font-semibold tracking-widest uppercase text-amber-700 mb-2">Private review, not published</p>
+    <h1 class="text-3xl font-extrabold mb-2">LinkedIn queue: posts 1 to 5</h1>
+    <p class="text-sm text-slate-500 mb-4">Preview build only, marked noindex, not on the live site. Dates skip the two holiday weeks (Dec 22 and Dec 29), when feeds and recruiters go quiet.</p>
+    <nav class="flex flex-wrap gap-2 mb-10 text-sm">{posts.map((p) => <a class="rounded-full border border-slate-300 dark:border-slate-600 px-3 py-1" href={`#${p.id}`}>{p.id} · {p.date}</a>)}</nav>
+
+    {posts.map((p) => (
+      <div id={p.id} class="mb-16 scroll-mt-24">
+        <p class="text-xs font-semibold tracking-widest uppercase text-teal-700 mb-1">{p.id} · {p.date} · {[...p.text].length} / 3,000 characters</p>
+        <h2 class="text-2xl font-bold mb-4">{p.title}</h2>
+        <article class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+          <header class="flex gap-3 items-start p-4">
+            <div class="w-12 h-12 shrink-0 rounded-full bg-teal-700 text-white flex items-center justify-center font-bold">PG</div>
+            <div class="min-w-0">
+              <p class="font-semibold leading-tight">Pete Ghiorse</p>
+              <p class="text-xs text-slate-500 leading-snug">{headline}</p>
+              <p class="text-xs text-slate-400">{p.date} · Public</p>
+            </div>
+          </header>
+          <div class="px-4 pb-4 text-[15px] leading-relaxed whitespace-pre-line">{p.text}</div>
+          {p.image && <img src={p.image} width="1200" height="1500" alt="Old design: 99% on the original wording, 49% reworded. New design: 71% on the original wording, 65% reworded." class="w-full h-auto border-t border-slate-200 dark:border-slate-700" />}
+          <div class="p-4 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50">
+            <p class="text-xs font-semibold text-slate-500 mb-1">First comment (post within about 60 seconds)</p>
+            <p class="text-sm break-words">{p.comment}</p>
+          </div>
+        </article>
+        {p.open.length > 0 && (
+          <div class="mt-4 rounded-lg border border-amber-300 bg-amber-50 dark:bg-amber-900/20 p-4">
+            <p class="text-sm font-semibold mb-2">Open before you post</p>
+            <ol class="list-decimal pl-5 space-y-1 text-sm">{p.open.map((o) => <li>{o}</li>)}</ol>
+          </div>
+        )}
+        {p.image && <p class="mt-3 text-sm"><a class="underline" href={p.image} download>Download the graphic (PNG, 1200×1500)</a></p>}
+      </div>
+    ))}
+  </section>
+</BaseLayout>
