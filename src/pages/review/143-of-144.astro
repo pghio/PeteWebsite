@@ -1,0 +1,50 @@
+---
+// PRIVATE REVIEW PAGE. Lives only on the review/linkedin-143-of-144 preview branch. Never merge to main.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const headline = 'Group Product Manager, AI/ML @ Capital One | Building & evaluating production AI agents | Founder (acquired) | NYC';
+const post = "My AI agent passed 143 of 144 release tests.\n\nThen I had the same requests reworded by an AI that had never seen the code. It passed 34 of 69.\n\nOn lists, 2 of 15.\n\nThe agent is Dew, the assistant inside Honeydew, my family organizer app. It runs a family's lists, calendar and reminders. In front of the model sat a stack of shortcuts: pattern matchers and fixed rules that caught common requests before the model ever saw them. Each one was added to fix a real failure. Each one was also tuned to the exact sentences in my tests.\n\nSo my tests were measuring the shortcuts, not the agent. My note in the build log that night: \"The tests are not passing if we just hardwire answers to our tests.\"\n\nThe obvious fix was to simplify. Send every request straight to the model, along with what it needs to know about the family. Keep the regular code, but only to check the model's plan against the database before anything gets saved.\n\nI built that as a switch I could flip, and tested both designs on the same build, with the same model, on the same day.\n\nOld design vs. new design:\n\nReworded requests\n→ Core tests: 49% vs. 65%\n→ Full test set: 40% vs. 55%\n\nThe original wording\n→ Core tests: 99% vs. 71%\n→ Full test set: 94% vs. 71%\n\nThe new design got about 15 points better on reworded requests and broke a lot of what already worked. Calendar events failed to save. A list someone dictated came back with oat milk on it, \"since you always buy it.\" Once, asked to keep \"just the 5 things I said,\" it proposed deleting items from other lists. It asked first and nothing was deleted, but that was the plan it wrote.\n\nSo the switch stayed off. Two things changed instead:\n\n1. The reworded score became a release number next to the original one. A build doesn't ship unless the two are within 5 points.\n2. The new design gets turned on one type of task at a time, and only where it beats the old one on both.\n\nWhat I took from it: test your agent with wording you didn't build it around. That's what real people will type.\n\nSimplifying the design didn't fix the problem. Testing with new wording is what showed me which parts were doing real work and which only worked on my test sentences.\n\nCaveats: test environment, made-up households, no real user data. The rewording came from a separate AI model that never saw the code, not from real families. Some results are single runs.";
+const comment = "The earlier studies in this series, including the 227-scenario study of when agents should act, ask, or stop: https://peterghiorse.com/research?utm_source=linkedin&utm_medium=social&utm_campaign=content_distribution&utm_content=143_of_144";
+const chars = [...post].length;
+const hookLines = post.split('\n\n').slice(0, 3);
+const open = [
+  'Is the "within 5 points" release rule still in force? If not, put item 1 in the past tense.',
+  'Is the new design still being turned on one task type at a time? (Last record: Oct 19, one type qualified.)',
+  'Keep or cut your build-log quote.',
+  'Publication policy check done once before the campaign starts.',
+];
+---
+
+<BaseLayout title="Review: 143 of 144 (LinkedIn draft)" description="Private review page." noindex={true}>
+  <section class="max-w-2xl mx-auto px-6 py-12">
+    <p class="text-xs font-semibold tracking-widest uppercase text-amber-700 mb-2">Private review, not published</p>
+    <h1 class="text-3xl font-extrabold mb-2">LinkedIn draft: “143 of 144”</h1>
+    <p class="text-sm text-slate-500 mb-8">{chars} of 3,000 characters. The link goes in the first comment. Preview build only, marked noindex, not on the live site.</p>
+
+    <article class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm overflow-hidden">
+      <header class="flex gap-3 items-start p-4">
+        <div class="w-12 h-12 shrink-0 rounded-full bg-teal-700 text-white flex items-center justify-center font-bold">PG</div>
+        <div class="min-w-0">
+          <p class="font-semibold leading-tight">Pete Ghiorse</p>
+          <p class="text-xs text-slate-500 leading-snug">{headline}</p>
+          <p class="text-xs text-slate-400">Now · Public</p>
+        </div>
+      </header>
+      <div class="px-4 pb-4 text-[15px] leading-relaxed whitespace-pre-line">{post}</div>
+      <img src="/images/posts/143-of-144.png" width="1200" height="1500" alt="Two designs, two sets of wording. Old design: 99% on the original wording, 49% reworded. New design: 71% on the original wording, 65% reworded." class="w-full h-auto border-t border-slate-200 dark:border-slate-700" />
+      <div class="p-4 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50">
+        <p class="text-xs font-semibold text-slate-500 mb-1">First comment (post within about 60 seconds)</p>
+        <p class="text-sm break-words">{comment}</p>
+      </div>
+    </article>
+
+    <h2 class="text-xl font-bold mt-12 mb-3">What shows before “…see more”</h2>
+    <div class="rounded-lg border border-slate-200 dark:border-slate-700 p-4 text-[15px] whitespace-pre-line">{hookLines.join('\n\n')}</div>
+
+    <h2 class="text-xl font-bold mt-12 mb-3">Open before you post</h2>
+    <ol class="list-decimal pl-6 space-y-2 text-[15px]">{open.map((o) => <li>{o}</li>)}</ol>
+
+    <h2 class="text-xl font-bold mt-12 mb-3">Graphic files</h2>
+    <p class="text-[15px]"><a class="underline" href="/images/posts/143-of-144.png" download>Download the PNG (1200×1500)</a> · <a class="underline" href="/images/posts/143-of-144.svg">SVG</a></p>
+  </section>
+</BaseLayout>
