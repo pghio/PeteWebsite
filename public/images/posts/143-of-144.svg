@@ -1,36 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
-  <rect width="1200" height="1500" fill="#F7F5EF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1350" width="1200" height="1350" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="1350" fill="#F7F5EF"/>
   <rect x="0" y="0" width="1200" height="8" fill="#2E7D78"/>
-  <text x="64" y="84" font-size="17" letter-spacing="3" fill="#9A7B57" font-weight="700">FIELD NOTES ON AGENTS THAT ACT</text>
-  <text x="64" y="172" font-size="62" font-weight="800" fill="#1B1E26" letter-spacing="-1.5">My agent passed 99% of its tests.</text>
-  <text x="64" y="246" font-size="62" font-weight="800" fill="#C2603C" letter-spacing="-1.5">Reworded, it passed 49%.</text>
-  <text x="64" y="310" font-size="24" fill="#5F636B">Same agent, same model, same day. Two designs, two sets of wording.</text>
-  <text x="64" y="346" font-size="24" fill="#5F636B">Neither design wins both.</text>
-  <text x="595" y="420" font-size="22" font-weight="700" letter-spacing="3" fill="#1B1E26" text-anchor="middle">OLD DESIGN</text>
-  <text x="595" y="450" font-size="18" fill="#5F636B" text-anchor="middle">Shortcuts first</text><text x="961" y="420" font-size="22" font-weight="700" letter-spacing="3" fill="#1B1E26" text-anchor="middle">NEW DESIGN</text>
-  <text x="961" y="450" font-size="18" fill="#5F636B" text-anchor="middle">Model first, code checks</text><text x="64" y="591" font-size="28" font-weight="700" fill="#1B1E26">Wording the</text><text x="64" y="625" font-size="28" font-weight="700" fill="#1B1E26">tests were</text><text x="64" y="659" font-size="28" font-weight="700" fill="#1B1E26">built on</text><rect x="420" y="470" width="350" height="290" rx="14" fill="#E3EFEC" stroke="#2E7D78" stroke-width="3"/>
-    <text x="595" y="630" font-size="128" font-weight="800" fill="#2E7D78" text-anchor="middle" letter-spacing="-4">99%</text>
-    <rect x="450" y="670" width="290" height="16" rx="8" fill="#E0DBCF"/>
-    <rect x="450" y="670" width="288" height="16" rx="8" fill="#2E7D78"/>
-    <text x="595" y="724" font-size="20" fill="#5F636B" text-anchor="middle" font-family="'SF Mono',Menlo,monospace">143 of 144 passed</text><rect x="786" y="470" width="350" height="290" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/>
-    <text x="961" y="630" font-size="128" font-weight="800" fill="#C2603C" text-anchor="middle" letter-spacing="-4">71%</text>
-    <rect x="816" y="670" width="290" height="16" rx="8" fill="#E0DBCF"/>
-    <rect x="816" y="670" width="205" height="16" rx="8" fill="#C2603C"/>
-    <text x="961" y="724" font-size="20" fill="#5F636B" text-anchor="middle" font-family="'SF Mono',Menlo,monospace">102 of 144 passed</text><text x="64" y="884" font-size="28" font-weight="700" fill="#1B1E26">Reworded by</text><text x="64" y="918" font-size="28" font-weight="700" fill="#1B1E26">an AI that</text><text x="64" y="952" font-size="28" font-weight="700" fill="#1B1E26">never saw</text><text x="64" y="986" font-size="28" font-weight="700" fill="#1B1E26">the code</text><rect x="420" y="780" width="350" height="290" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/>
-    <text x="595" y="940" font-size="128" font-weight="800" fill="#C2603C" text-anchor="middle" letter-spacing="-4">49%</text>
-    <rect x="450" y="980" width="290" height="16" rx="8" fill="#E0DBCF"/>
-    <rect x="450" y="980" width="143" height="16" rx="8" fill="#C2603C"/>
-    <text x="595" y="1034" font-size="20" fill="#5F636B" text-anchor="middle" font-family="'SF Mono',Menlo,monospace">34 of 69 passed</text><rect x="786" y="780" width="350" height="290" rx="14" fill="#E3EFEC" stroke="#2E7D78" stroke-width="3"/>
-    <text x="961" y="940" font-size="128" font-weight="800" fill="#2E7D78" text-anchor="middle" letter-spacing="-4">65%</text>
-    <rect x="816" y="980" width="290" height="16" rx="8" fill="#E0DBCF"/>
-    <rect x="816" y="980" width="189" height="16" rx="8" fill="#2E7D78"/>
-    <text x="961" y="1034" font-size="20" fill="#5F636B" text-anchor="middle" font-family="'SF Mono',Menlo,monospace">45 of 69 passed</text>
-  <rect x="64" y="1108" width="1072" height="170" rx="16" fill="#1B1E26"/>
-  <text x="104" y="1182" font-size="34" font-weight="700" fill="#FFFFFF">Test your agent with wording you didn't build it around.</text>
-  <text x="104" y="1232" font-size="34" font-weight="700" fill="#9FD3CC">That's what real people will type.</text>
-  <text x="64" y="1340" font-size="18" fill="#8A8E96">Core release tests, one build, one model, Oct 14, 2026. Old design: pattern matchers and fixed rules</text>
-  <text x="64" y="1366" font-size="18" fill="#8A8E96">answer before the model. New design: the model plans, regular code checks the plan before saving.</text>
-  <text x="64" y="1392" font-size="18" fill="#8A8E96">Test environment, made-up households, no real user data.</text>
-  <text x="64" y="1452" font-size="20" font-weight="700" fill="#1B1E26">Pete Ghiorse</text>
-  <text x="1136" y="1452" font-size="20" fill="#2E7D78" text-anchor="end">peterghiorse.com</text>
+  <text x="64" y="140" font-size="62" font-weight="800" fill="#1B1E26" letter-spacing="-1.5">My agent passed 99% of its tests.</text>
+  <text x="64" y="214" font-size="62" font-weight="800" fill="#C2603C" letter-spacing="-1.5">Reworded, it passed 49%.</text>
+  <text x="595" y="320" font-size="24" font-weight="700" letter-spacing="3" fill="#1B1E26" text-anchor="middle">SHORTCUTS FIRST</text><text x="961" y="320" font-size="24" font-weight="700" letter-spacing="3" fill="#1B1E26" text-anchor="middle">MODEL FIRST</text><text x="64" y="485" font-size="34" font-weight="700" fill="#1B1E26">Original</text><text x="64" y="525" font-size="34" font-weight="700" fill="#1B1E26">wording</text><rect x="420" y="350" width="350" height="290" rx="14" fill="#E3EFEC" stroke="#2E7D78" stroke-width="3"/>
+    <text x="595" y="510" font-size="128" font-weight="800" fill="#2E7D78" text-anchor="middle" letter-spacing="-4">99%</text>
+    <rect x="450" y="565" width="290" height="18" rx="9" fill="#E0DBCF"/>
+    <rect x="450" y="565" width="288" height="18" rx="9" fill="#2E7D78"/><rect x="786" y="350" width="350" height="290" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/>
+    <text x="961" y="510" font-size="128" font-weight="800" fill="#C2603C" text-anchor="middle" letter-spacing="-4">71%</text>
+    <rect x="816" y="565" width="290" height="18" rx="9" fill="#E0DBCF"/>
+    <rect x="816" y="565" width="205" height="18" rx="9" fill="#C2603C"/><text x="64" y="815" font-size="34" font-weight="700" fill="#1B1E26">Reworded</text><rect x="420" y="660" width="350" height="290" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/>
+    <text x="595" y="820" font-size="128" font-weight="800" fill="#C2603C" text-anchor="middle" letter-spacing="-4">49%</text>
+    <rect x="450" y="875" width="290" height="18" rx="9" fill="#E0DBCF"/>
+    <rect x="450" y="875" width="143" height="18" rx="9" fill="#C2603C"/><rect x="786" y="660" width="350" height="290" rx="14" fill="#E3EFEC" stroke="#2E7D78" stroke-width="3"/>
+    <text x="961" y="820" font-size="128" font-weight="800" fill="#2E7D78" text-anchor="middle" letter-spacing="-4">65%</text>
+    <rect x="816" y="875" width="290" height="18" rx="9" fill="#E0DBCF"/>
+    <rect x="816" y="875" width="189" height="18" rx="9" fill="#2E7D78"/>
+  <rect x="64" y="992" width="1072" height="200" rx="16" fill="#1B1E26"/>
+  <text x="104" y="1076" font-size="40" font-weight="700" fill="#FFFFFF">Now the failing 35% of tests can be trusted</text>
+  <text x="104" y="1132" font-size="40" font-weight="700" fill="#9FD3CC">to hill-climb your agent.</text>
+  <text x="1136" y="1290" font-size="22" fill="#2E7D78" text-anchor="end">peterghiorse.com</text>
 </svg>
