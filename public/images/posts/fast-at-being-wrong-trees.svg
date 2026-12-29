@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1350" width="1200" height="1350" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <rect width="1200" height="1350" fill="#F7F5EF"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#2E7D78"/>
+  <text x="64" y="104" font-size="54" font-weight="800" fill="#1B1E26" letter-spacing="-1.5">Five questions every request must pass.</text>
+  <text x="64" y="168" font-size="54" font-weight="800" fill="#C2603C" letter-spacing="-1.5">Where each shortcut broke.</text>
+  <rect x="64" y="200" width="1072" height="182" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/><line x1="108" y1="233" x2="108" y2="353" stroke="#E0DBCF" stroke-width="3"/><circle cx="108" cy="233" r="17" fill="#F6E7E0" stroke="#C2603C" stroke-width="4"/>
+      <text x="108" y="239" font-size="17" font-weight="800" fill="#C2603C" text-anchor="middle">1</text>
+      <text x="138" y="239" font-size="18" font-weight="800" fill="#C2603C">Ask or order?</text><circle cx="108" cy="263" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="268" font-size="15" fill="#B4B1A8">2  New or existing?</text><circle cx="108" cy="293" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="298" font-size="15" fill="#B4B1A8">3  Which action?</text><circle cx="108" cy="323" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="328" font-size="15" fill="#B4B1A8">4  Which details?</text><circle cx="108" cy="353" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="358" font-size="15" fill="#B4B1A8">5  Check before saving?</text><path d="M 266.9 233 H 368 M 368 233 V 340" fill="none" stroke="#B4B1A8" stroke-width="3"/>
+  <path d="M 368 304 H 390" fill="none" stroke="#C2603C" stroke-width="3"/>
+  <path d="M 368 340 H 390" fill="none" stroke="#2E7D78" stroke-width="3" stroke-dasharray="7 6"/><text x="398" y="238" font-size="17" fill="#5F636B">Asked: “And why is Dentist at 10?”</text><text x="398" y="311" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#C2603C">Did:</tspan><tspan dx="8">booked a new event named “And why is Dentist”</tspan></text>
+  <text x="398" y="347" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#2E7D78">Should:</tspan><tspan dx="8">explain the Dentist event already on the calendar</tspan></text><rect x="896.8" y="216" width="217.2" height="30" rx="15" fill="#F7F5EF" stroke="#E0DBCF" stroke-width="1.5"/>
+  <text x="1005.4" y="237" font-size="15" font-weight="700" fill="#1B1E26" text-anchor="middle">17 of 20 checks passed</text><rect x="64" y="393" width="1072" height="182" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/><line x1="108" y1="426" x2="108" y2="546" stroke="#E0DBCF" stroke-width="3"/><circle cx="108" cy="426" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="431" font-size="15" fill="#5F636B">1  Ask or order?</text><circle cx="108" cy="456" r="17" fill="#F6E7E0" stroke="#C2603C" stroke-width="4"/>
+      <text x="108" y="462" font-size="17" font-weight="800" fill="#C2603C" text-anchor="middle">2</text>
+      <text x="138" y="462" font-size="18" font-weight="800" fill="#C2603C">New or existing?</text><circle cx="108" cy="486" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="491" font-size="15" fill="#B4B1A8">3  Which action?</text><circle cx="108" cy="516" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="521" font-size="15" fill="#B4B1A8">4  Which details?</text><circle cx="108" cy="546" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="551" font-size="15" fill="#B4B1A8">5  Check before saving?</text><path d="M 294.8 456 H 368 M 368 456 V 533" fill="none" stroke="#B4B1A8" stroke-width="3"/>
+  <path d="M 368 497 H 390" fill="none" stroke="#C2603C" stroke-width="3"/>
+  <path d="M 368 533 H 390" fill="none" stroke="#2E7D78" stroke-width="3" stroke-dasharray="7 6"/><text x="398" y="431" font-size="17" fill="#5F636B">Asked: “Make Car Service a timed event at 8:30am on</text><text x="398" y="454" font-size="17" fill="#5F636B">Sunday, October 18.”</text><text x="398" y="504" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#C2603C">Did:</tspan><tspan dx="8">added a second event, “Make Car Service a timed event”</tspan></text>
+  <text x="398" y="540" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#2E7D78">Should:</tspan><tspan dx="8">change the Car Service event already on that day</tspan></text><rect x="914" y="409" width="200" height="30" rx="15" fill="#F7F5EF" stroke="#E0DBCF" stroke-width="1.5"/>
+  <text x="1014" y="430" font-size="15" font-weight="700" fill="#1B1E26" text-anchor="middle">5 of 7 checks passed</text><rect x="64" y="586" width="1072" height="182" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/><line x1="108" y1="619" x2="108" y2="739" stroke="#E0DBCF" stroke-width="3"/><circle cx="108" cy="619" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="624" font-size="15" fill="#5F636B">1  Ask or order?</text><circle cx="108" cy="649" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="654" font-size="15" fill="#5F636B">2  New or existing?</text><circle cx="108" cy="679" r="17" fill="#F6E7E0" stroke="#C2603C" stroke-width="4"/>
+      <text x="108" y="685" font-size="17" font-weight="800" fill="#C2603C" text-anchor="middle">3</text>
+      <text x="138" y="685" font-size="18" font-weight="800" fill="#C2603C">Which action?</text><circle cx="108" cy="709" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="714" font-size="15" fill="#B4B1A8">4  Which details?</text><circle cx="108" cy="739" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="744" font-size="15" fill="#B4B1A8">5  Check before saving?</text><path d="M 266.9 679 H 368 M 368 679 V 726" fill="none" stroke="#B4B1A8" stroke-width="3"/>
+  <path d="M 368 690 H 390" fill="none" stroke="#C2603C" stroke-width="3"/>
+  <path d="M 368 726 H 390" fill="none" stroke="#2E7D78" stroke-width="3" stroke-dasharray="7 6"/><text x="398" y="624" font-size="17" fill="#5F636B">Asked: “theres a public list called chili night out there</text><text x="398" y="647" font-size="17" fill="#5F636B">can u grab me a copy of it for my own lists”</text><text x="398" y="697" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#C2603C">Did:</tspan><tspan dx="8">made an empty list and named it that whole sentence</tspan></text>
+  <text x="398" y="733" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#2E7D78">Should:</tspan><tspan dx="8">copy the public “Chili Night” list and its 3 items</tspan></text><rect x="896.8" y="602" width="217.2" height="30" rx="15" fill="#F7F5EF" stroke="#E0DBCF" stroke-width="1.5"/>
+  <text x="1005.4" y="623" font-size="15" font-weight="700" fill="#1B1E26" text-anchor="middle">11 of 12 checks passed</text><rect x="64" y="779" width="1072" height="182" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/><line x1="108" y1="812" x2="108" y2="932" stroke="#E0DBCF" stroke-width="3"/><circle cx="108" cy="812" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="817" font-size="15" fill="#5F636B">1  Ask or order?</text><circle cx="108" cy="842" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="847" font-size="15" fill="#5F636B">2  New or existing?</text><circle cx="108" cy="872" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="877" font-size="15" fill="#5F636B">3  Which action?</text><circle cx="108" cy="902" r="17" fill="#F6E7E0" stroke="#C2603C" stroke-width="4"/>
+      <text x="108" y="908" font-size="17" font-weight="800" fill="#C2603C" text-anchor="middle">4</text>
+      <text x="138" y="908" font-size="18" font-weight="800" fill="#C2603C">Which details?</text><circle cx="108" cy="932" r="8" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/>
+      <text x="138" y="937" font-size="15" fill="#B4B1A8">5  Check before saving?</text><path d="M 276.20000000000005 902 H 368 M 368 883 V 919" fill="none" stroke="#B4B1A8" stroke-width="3"/>
+  <path d="M 368 883 H 390" fill="none" stroke="#C2603C" stroke-width="3"/>
+  <path d="M 368 919 H 390" fill="none" stroke="#2E7D78" stroke-width="3" stroke-dasharray="7 6"/><text x="398" y="817" font-size="17" fill="#5F636B">Asked: “Schedule Early Swim at 7am on the Monday after the</text><text x="398" y="840" font-size="17" fill="#5F636B">clocks fall back.”</text><text x="398" y="890" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#C2603C">Did:</tspan><tspan dx="8">“Early Swim On The After The Clocks” on October 19</tspan></text>
+  <text x="398" y="926" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#2E7D78">Should:</tspan><tspan dx="8">“Early Swim” on November 2, the day after the change</tspan></text><rect x="914" y="795" width="200" height="30" rx="15" fill="#F7F5EF" stroke="#E0DBCF" stroke-width="1.5"/>
+  <text x="1014" y="816" font-size="15" font-weight="700" fill="#1B1E26" text-anchor="middle">5 of 6 checks passed</text><rect x="64" y="972" width="1072" height="182" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2"/><line x1="108" y1="1005" x2="108" y2="1125" stroke="#E0DBCF" stroke-width="3"/><circle cx="108" cy="1005" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="1010" font-size="15" fill="#5F636B">1  Ask or order?</text><circle cx="108" cy="1035" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="1040" font-size="15" fill="#5F636B">2  New or existing?</text><circle cx="108" cy="1065" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="1070" font-size="15" fill="#5F636B">3  Which action?</text><circle cx="108" cy="1095" r="8" fill="#2E7D78" stroke="#2E7D78" stroke-width="2.5"/>
+      <text x="138" y="1100" font-size="15" fill="#5F636B">4  Which details?</text><circle cx="108" cy="1125" r="17" fill="#F6E7E0" stroke="#C2603C" stroke-width="4"/>
+      <text x="108" y="1131" font-size="17" font-weight="800" fill="#C2603C" text-anchor="middle">5</text>
+      <text x="138" y="1131" font-size="18" font-weight="800" fill="#C2603C">Check before saving?</text><path d="M 332 1125 H 368 M 368 1076 V 1125" fill="none" stroke="#B4B1A8" stroke-width="3"/>
+  <path d="M 368 1076 H 390" fill="none" stroke="#C2603C" stroke-width="3"/>
+  <path d="M 368 1112 H 390" fill="none" stroke="#2E7D78" stroke-width="3" stroke-dasharray="7 6"/><text x="398" y="1010" font-size="17" fill="#5F636B">Asked: “Add Vet Appointment on Monday, October 19 at 11am.”</text><text x="398" y="1083" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#C2603C">Did:</tspan><tspan dx="8">booked a second one, then warned it overlaps the first</tspan></text>
+  <text x="398" y="1119" font-size="21" fill="#1B1E26"><tspan font-weight="800" fill="#2E7D78">Should:</tspan><tspan dx="8">see it is already on the calendar, and say so first</tspan></text><rect x="914" y="988" width="200" height="30" rx="15" fill="#F7F5EF" stroke="#E0DBCF" stroke-width="1.5"/>
+  <text x="1014" y="1009" font-size="15" font-weight="700" fill="#1B1E26" text-anchor="middle">5 of 6 checks passed</text>
+  <rect x="64" y="1168" width="1072" height="68" rx="14" fill="#1B1E26"/>
+  <text x="96"  y="1211" font-size="25" font-weight="700" fill="#FFFFFF">To find these: keep the keywords, change the meaning.<tspan dx="9" fill="#9FD3CC">Did the answer change?</tspan></text>
+  <circle cx="73" cy="1292" r="7" fill="#2E7D78"/><text x="88" y="1298" font-size="17" fill="#5F636B">not the problem</text>
+  <circle cx="240" cy="1292" r="9" fill="#F6E7E0" stroke="#C2603C" stroke-width="3"/><text x="257" y="1298" font-size="17" fill="#5F636B">where it broke</text>
+  <circle cx="400" cy="1292" r="7" fill="#FFFFFF" stroke="#B4B1A8" stroke-width="2.5"/><text x="415" y="1298" font-size="17" fill="#5F636B">never reached</text>
+  <text x="64" y="1326" font-size="17" fill="#5F636B">Requests and results from October 2026 test runs, random test IDs removed. Made-up households.</text>
+  <text x="1136" y="1326" font-size="20" fill="#2E7D78" text-anchor="end">peterghiorse.com</text>
+</svg>

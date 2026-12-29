@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1350" width="1200" height="1350" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect width="1200" height="1350" fill="#F7F5EF"/>
+<rect width="1200" height="8" fill="#2E7D78"/>
+<path d="M 100 96 H 1100 a 36 36 0 0 1 36 36 V 406.06 a 36 36 0 0 1 -36 36 H 214 L 148 492.06 L 160 442.06 H 100 a 36 36 0 0 1 -36 -36 V 132 a 36 36 0 0 1 36 -36 Z" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="895" y="151.84" width="192" height="86.24000000000001" rx="8" fill="#CDE6E1" transform="rotate(-0.7 995 194.96)"/><rect x="103" y="297.84000000000003" width="680" height="86.24000000000001" rx="8" fill="#CDE6E1" transform="rotate(-0.7 447 340.96)"/>
+<text x="110" y="218.06" font-size="77" font-weight="700" fill="#1B1E26" xml:space="preserve">Can I book Dentist at 3 pm</text><text x="110" y="364.06" font-size="77" font-weight="700" fill="#1B1E26" xml:space="preserve">Friday, October 16<tspan fill="#C2603C">?</tspan></text>
+<path d="M 113 236.06 C 316.4 230.06, 553.7 240.06, 791 234.06" fill="none" stroke="#C2603C" stroke-width="6" stroke-linecap="round"/><path d="M 785.859 320.17 C 791.557 278.59000000000003, 844.2635 280.90000000000003, 839.99 336.34000000000003 C 837.141 394.09000000000003, 777.312 391.78000000000003, 781.5855 331.72 C 783.01 310.93, 790.1325 297.07000000000005, 800.104 291.064" fill="none" stroke="#C2603C" stroke-width="6" stroke-linecap="round"/><text x="863.99" y="345.34000000000003" font-size="22" font-weight="700" letter-spacing="2" fill="#C2603C">NOT READ</text>
+<text x="995" y="262.06" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="2" fill="#2E7D78">TIME</text><text x="447" y="408.06" text-anchor="middle" font-size="22" font-weight="700" letter-spacing="2" fill="#2E7D78">DATE</text>
+<text x="113" y="274.06" font-size="22" font-weight="700" letter-spacing="2" fill="#C2603C">LEFT OVER</text>
+<path d="M 600 472.06 V 666.06" stroke="#1B1E26" stroke-width="7" stroke-linecap="round"/>
+<path d="M 578 642.06 L 600 668.06 L 622 642.06" fill="none" stroke="#1B1E26" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="530.06" width="208" height="68" rx="34" fill="#1B1E26"/>
+<text x="600" y="576.06" text-anchor="middle" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="34" font-weight="700" fill="#FFFFFF">/regex/</text>
+<rect x="64" y="694.06" width="1072" height="214" rx="20" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2.5"/>
+<rect x="98" y="730.06" width="132" height="142" rx="14" fill="#FFFFFF" stroke="#E0DBCF" stroke-width="2.5"/>
+<path d="M 98 774.06 V 744.06 a 14 14 0 0 1 14 -14 H 216 a 14 14 0 0 1 14 14 V 774.06 Z" fill="#2E7D78"/>
+<text x="164" y="761.06" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="3" fill="#FFFFFF">FRI OCT</text>
+<text x="164" y="848.06" text-anchor="middle" font-size="70" font-weight="700" fill="#1B1E26">16</text>
+<text x="270" y="786.06" font-size="50" font-weight="700" fill="#1B1E26">Can I book Dentist</text>
+<path d="M 270 804.06 C 410 798.06, 570 809.06, 712 802.06" fill="none" stroke="#C2603C" stroke-width="5" stroke-linecap="round"/>
+<rect x="262" y="826.06" width="146" height="46" rx="8" fill="#CDE6E1"/>
+<text x="270" y="860.06" font-size="32" font-weight="700" fill="#1B1E26">3:00 PM</text>
+<rect x="850" y="769.06" width="252" height="64" rx="32" fill="#2E7D78"/>
+<path d="M 884 802.06 l 13 13 l 24 -27" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="936" y="811.06" font-size="28" font-weight="700" letter-spacing="2" fill="#FFFFFF">BOOKED</text>
+<text x="64" y="1064.06" font-size="60" font-weight="700" fill="#1B1E26">A regex can find a time and a date.</text>
+<text x="64" y="1144.06" font-size="60" font-weight="700" fill="#C2603C">But it can’t tell you were only asking.</text>
+<text x="64" y="1300" font-size="20" fill="#5F636B">From an October 2026 test run of my own app. Made-up household, random test ID removed.</text>
+<text x="1136" y="1300" text-anchor="end" font-size="20" fill="#2E7D78">peterghiorse.com</text>
+</svg>

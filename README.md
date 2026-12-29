@@ -17,6 +17,7 @@ The canonical portfolio and research archive for [Pete Ghiorse](https://peterghi
 
 | Question | Article | Methods repository |
 | --- | --- | --- |
+| Does an agent act on what was meant, or on the keywords? | [Field note and five-question check](https://peterghiorse.com/blog/a-regex-cant-tell-you-were-only-asking) | [`meaning-probes`](https://github.com/pghio/meaning-probes) |
 | When should an agent stop rather than act? | [Six-model restraint study](https://peterghiorse.com/blog/llms-knowing-when-to-stop) | [`agent-restraint-evals`](https://github.com/pghio/agent-restraint-evals) |
 | Which model fits one production-shaped workload? | [2,800-call benchmark](https://peterghiorse.com/blog/llm-benchmark-stop-defaulting-to-the-frontier) | [`llm-agent-benchmark`](https://github.com/pghio/llm-agent-benchmark) |
 | What can a small LLM-referral sample support? | [90-day discoverability field note](https://peterghiorse.com/blog/llm-discoverability-research) | [`llm-discoverability-field-note`](https://github.com/pghio/llm-discoverability-field-note) |
