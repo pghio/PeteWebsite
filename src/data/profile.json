@@ -241,9 +241,54 @@
       "text": "The LLM-discoverability field-note materials repository is public.",
       "evidence": "https://github.com/pghio/llm-discoverability-field-note",
       "reviewed": "2026-07-22"
+    },
+    {
+      "id": "research.meaning-probes-2026-12-29",
+      "state": "study_snapshot",
+      "text": "The December 29, 2026 field note reports 2,173 interpretation patterns counted on October 17, 2026 and 1,479 on December 9, 2026, and a five-question check that broke 8 of 9 rewordings on a regex-driven practice agent and 7 of 25 on a model-driven one.",
+      "evidence": "/blog/a-regex-cant-tell-you-were-only-asking",
+      "reviewed": "2026-12-29"
+    },
+    {
+      "id": "research.meaning-probes-repository",
+      "state": "approved_current",
+      "text": "The meaning-probes skill repository is public.",
+      "evidence": "https://github.com/pghio/meaning-probes",
+      "reviewed": "2026-12-29"
     }
   ],
   "research": [
+    {
+      "id": "meaning-probes-field-note-2026-12-29",
+      "title": "A Regex Can Find a Time and a Date. It Can't Tell You Were Only Asking.",
+      "url": "https://peterghiorse.com/blog/a-regex-cant-tell-you-were-only-asking",
+      "repository": "https://github.com/pghio/meaning-probes",
+      "published": "2026-12-29",
+      "state": "study_snapshot",
+      "scope": "A field note from one product's test environment in October 2026, and a five-question check for agents that act on keywords, packaged as a skill and tried on two small practice agents written by the author. No real user data was used.",
+      "method": "Requests and saved results were read from dated test-harness runs with made-up households. The October shortcut function was then called directly on one base request and five rewordings. The packaged check was run on a regex-driven practice agent (9 rewordings, once each) and a model-driven one (25 rewordings, three runs each, 90 model calls), comparing saved state before and after each request.",
+      "numbers": {
+        "interpretationPatternsOct17": 2173,
+        "interpretationPatternsDec09": 1479,
+        "shortcutFileLinesBefore": 2012,
+        "shortcutFileLinesAfter": 203,
+        "octoberShortcutRewordings": 5,
+        "octoberShortcutBreaks": 2,
+        "regexPracticeAgentRewordings": 9,
+        "regexPracticeAgentBreaks": 8,
+        "modelPracticeAgentRewordings": 25,
+        "modelPracticeAgentBreaks": 7,
+        "modelPracticeAgentRunsPerProbe": 3,
+        "modelPracticeAgentCalls": 90
+      },
+      "limitations": [
+        "The examples come from one codebase and one kind of agent; the check has not been run on anyone else's production agent.",
+        "Both practice agents are small and were written by the author, and the regex-driven one has its breaks planted on purpose.",
+        "Model answers vary between runs: on the model-driven practice agent three of the seven breaks occurred in every run and four in one or two runs of three.",
+        "Who wrote each of the 2,173 patterns was not traced; the account that coding agents added them is the author's.",
+        "Passing the five probes does not show an agent is correct, only that these kinds of break did not appear for the requests tried."
+      ]
+    },
     {
       "id": "restraint-study-2026-06-24",
       "title": "We Gave Six LLMs a Family to Run. Most Hesitated. One Crossed the Safety Line.",

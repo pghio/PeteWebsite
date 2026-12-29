@@ -79,6 +79,12 @@
   },
   "research": [
     {
+      "id": "meaning-probes-field-note-2026-12-29",
+      "url": "https://peterghiorse.com/blog/a-regex-cant-tell-you-were-only-asking",
+      "repository": "https://github.com/pghio/meaning-probes",
+      "state": "study_snapshot"
+    },
+    {
       "id": "restraint-study-2026-06-24",
       "url": "https://peterghiorse.com/blog/llms-knowing-when-to-stop",
       "repository": "https://github.com/pghio/agent-restraint-evals",

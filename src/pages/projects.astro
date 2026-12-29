@@ -6,7 +6,8 @@ import { PROFILE, RESEARCH } from '../data/profile';
 const restraint = RESEARCH.find((study) => study.id === 'restraint-study-2026-06-24');
 const benchmark = RESEARCH.find((study) => study.id === 'production-benchmark-2026-04-15');
 const discoverability = RESEARCH.find((study) => study.id === 'llm-discoverability-field-note-2026-04-14');
-if (!restraint || !benchmark || !discoverability) throw new Error('Required research records are missing');
+const probes = RESEARCH.find((study) => study.id === 'meaning-probes-field-note-2026-12-29');
+if (!restraint || !benchmark || !discoverability || !probes) throw new Error('Required research records are missing');
 ---
 
 <BaseLayout
@@ -46,6 +47,17 @@ if (!restraint || !benchmark || !discoverability) throw new Error('Required rese
         evidenceHref="https://gethoneydew.app"
         evidenceLabel="Visit Honeydew"
         status="Founded 2025"
+      />
+      <ProfileCaseStudy
+        eyebrow="Agent reliability"
+        title="2,173 patterns, one standing rule"
+        summary={`A family assistant booked an appointment called "Can I book Dentist" and its test passed. ${probes.numbers.interpretationPatternsOct17.toLocaleString()} patterns were answering before the model was asked.`}
+        role="Found the failure in my own release tests, traced it to shortcut code added one failing test at a time, wrote the rule that stopped it, and packaged the check as an open skill for coding agents."
+        method="Keep a request's keywords and change its meaning five ways, compare saved state before and after, and enforce a pattern count in the build that can only fall."
+        outcome={`Patterns fell from ${probes.numbers.interpretationPatternsOct17.toLocaleString()} to ${probes.numbers.interpretationPatternsDec09.toLocaleString()}, and the main shortcut file from ${probes.numbers.shortcutFileLinesBefore.toLocaleString()} lines to ${probes.numbers.shortcutFileLinesAfter}. The check then found breaks in two practice agents, including one with no regexes in it.`}
+        evidenceHref="/blog/a-regex-cant-tell-you-were-only-asking"
+        repoHref={probes.repository}
+        status="December 29, 2026 snapshot"
       />
       <ProfileCaseStudy
         eyebrow="Agent restraint"
